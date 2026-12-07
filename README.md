@@ -25,7 +25,7 @@ Omada uses **OAuth 2.1** with open **RFC 7591 Dynamic Client Registration (DCR)*
 ### Google Antigravity
 
 ```bash
-agy plugin install https://github.com/MetraLtd/omada-plugin
+agy plugin install https://github.com/MetraTechnologies/omada-plugin
 ```
 
 ### Claude Code
@@ -33,7 +33,7 @@ agy plugin install https://github.com/MetraLtd/omada-plugin
 Install directly from GitHub in Claude Code:
 
 ```text
-/plugin install omada --marketplace MetraLtd/omada-plugin
+/plugin install omada --marketplace MetraTechnologies/omada-plugin
 ```
 
 Or connect the remote MCP server directly:
@@ -45,7 +45,7 @@ claude mcp add --transport http omada https://www.omada.ws/api/mcp
 ### OpenAI Codex
 
 ```bash
-codex plugin marketplace add MetraLtd/omada-plugin
+codex plugin marketplace add MetraTechnologies/omada-plugin
 codex plugin add omada@omada
 ```
 
