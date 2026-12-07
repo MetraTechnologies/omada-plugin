@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "omada": {
-      "url": "https://www.omada.ws/api/mcp"
+      "url": "https://www.omada.ws/api/mcp?profile=agy"
     }
   }
 }
