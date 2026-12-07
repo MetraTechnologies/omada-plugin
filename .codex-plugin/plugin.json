@@ -1,0 +1,45 @@
+{
+  "name": "omada",
+  "version": "1.0.0",
+  "description": "Connect your Omada workspace to search records, manage issues, read documents, and collaborate across spaces.",
+  "author": {
+    "name": "Metra Technologies Pty Ltd",
+    "url": "https://www.omada.ws"
+  },
+  "homepage": "https://www.omada.ws",
+  "repository": "https://github.com/MetraLtd/omada-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "omada",
+    "issues",
+    "tickets",
+    "docs",
+    "project-management",
+    "workspace",
+    "collaboration"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Omada",
+    "shortDescription": "Search and manage Omada.",
+    "longDescription": "Connect your Omada workspace over MCP with OAuth 2.1 (RFC 7591 Dynamic Client Registration) to search and manage issues, epics, documents, slides, databases, projects, mail, workflows, and custom apps across spaces.",
+    "developerName": "Metra Technologies Pty Ltd",
+    "category": "Productivity",
+    "capabilities": [
+      "Search workspace records",
+      "Manage issues and projects",
+      "Read and collaborate on documents"
+    ],
+    "websiteURL": "https://www.omada.ws",
+    "supportURL": "https://www.omada.ws/contact",
+    "privacyPolicyURL": "https://www.omada.ws/privacy-policy",
+    "termsOfServiceURL": "https://www.omada.ws/terms-of-service",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "List the open issues assigned to me in Omada",
+      "Search Omada for recent documents and meeting notes",
+      "Create a new issue in Omada with title, description, and priority"
+    ]
+  }
+}

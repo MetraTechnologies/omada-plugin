@@ -1,6 +1,6 @@
 # Omada Plugin
 
-Connect your [Omada](https://www.omada.ws) workspace to **Google Antigravity** (App, CLI, IDE extensions, and Remote Agents) and **Claude Code** over MCP with OAuth 2.1.
+Connect your [Omada](https://www.omada.ws) workspace to **Google Antigravity** (App, CLI, IDE extensions, and Remote Agents), **Claude Code**, and **OpenAI Codex / ChatGPT** over MCP with OAuth 2.1.
 
 ## Capabilities
 
@@ -30,10 +30,23 @@ agy plugin install https://github.com/MetraLtd/omada-plugin
 
 ### Claude Code
 
-Add this repository as a plugin marketplace or install from GitHub, or connect the remote MCP server directly:
+Install directly from GitHub in Claude Code:
+
+```text
+/plugin install omada --marketplace MetraLtd/omada-plugin
+```
+
+Or connect the remote MCP server directly:
 
 ```bash
 claude mcp add --transport http omada https://www.omada.ws/api/mcp
+```
+
+### OpenAI Codex
+
+```bash
+codex plugin marketplace add MetraLtd/omada-plugin
+codex plugin add omada@omada
 ```
 
 ## Example Workflows
@@ -52,3 +65,8 @@ agy plugin validate ./clients/plugin
 agy plugin install ./clients/plugin
 agy plugin list
 ```
+
+## Privacy & Support
+
+- **Privacy Policy:** https://www.omada.ws/privacy-policy
+- **Documentation:** https://www.omada.ws/docs
